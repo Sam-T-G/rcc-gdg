@@ -43,7 +43,7 @@ Academic dates below are from the RCCD 2026-2027 academic calendar (Fall 2026: c
 | 2026-11-23 | No classes November 23 to 29 | break | | n/a |
 | 2026-11-26 | Dark Thursday, no meeting (no-class week) | break | | n/a |
 | [TBD] | Officer elections | milestone | President | planned |
-| 2026-12-03 | Meeting 11: [Defend It](sessions/2026-12-03-defend-it.md) (Evidence, transfer). Demo Day slots assigned in the room. | meeting | President | planned |
+| 2026-12-03 | Meeting 11: Look back, step up (fall recap, officers as official GDG on Campus Organizers, the Spring 2027 hackathon scaffold; [plan](meetings/2026-12-03-plan.md)). Replaces Defend It. | meeting | President | planned |
 | 2026-12-04 | Retrospective and handoff PR opened (2 weeks before the last day) | deadline | President | planned |
 | 2026-12-10 | Meeting 12 and last meeting: [Demo Day](sessions/2026-12-10-demo-day.md) (Evidence, ship). Public, guests invited, published on Bevy. | event | Program lead | planned |
 | 2026-12-12 | Finals week (December 12 to 18) | break | | n/a |

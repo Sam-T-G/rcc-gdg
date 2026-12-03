@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GDG on Campus RCC · Thursday, December 3</title>
+<!--
+  GDG on Campus RCC, Thursday 2026-12-03, 2:30 PM, BLCIS A-210. Sam's brief
+  (2026-12-03): a quick recap of the fall, the leadership seats we're taking on
+  as official GDG on Campus organizers and what that gets you, then the big
+  goal: our own Google-backed hackathon in Spring 2027, scaffolded.
+  Replaces Meeting 11 "Defend It" on the calendar.
+  Sources: Google's emails to GDG on Campus organizers (onboarding follow-up
+  2026-08-21, NA hangout recap 2026-09-25, Build with Gemma hackathon email
+  2026-06-29, NA newsletter November 2026) and the public pages named in each
+  slide's notes. Plan and hackathon scaffold: semesters/2026-fall/meetings/2026-12-03-plan.md
+  Publish with:
+    scripts/publish-deck.sh semesters/2026-fall/decks/2026-12-03-step-up.html step-up --push
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,GRAD,opsz,wght@0,-50..200,17..18,400..700;1,-50..200,17..18,400..700&family=Google+Sans+Code:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="../../../deck-kit/deck.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js" integrity="sha512-oJ8QbaQThQoJZ7oEv+29jfPM6CcP+zUxh3PKJs1vyOhx0UraUrE7PQgeItu3dOuCJyrzWpoYMsVjkkPEBzbUqw==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+<script src="../../../deck-kit/deck.js" defer></script>
+<script src="../../../deck-kit/presenter.js" defer></script>
+<script src="../../../deck-kit/review.js" defer></script>
+</head>
+<body>
+<main class="deck" data-deck="2026-fall-step-up" data-ledger="GDG on Campus RCC · Thursday, December 3">
+
+<!-- ARRIVE: the fall, quickly ============================================= -->
+
+<section class="slide" data-kind="cover" data-move="arrive" data-starts="14:30" aria-label="Step up">
+  <img class="cover__lockup cover__lockup--light" src="../../../assets/gdg-on-campus-horizontal-light.svg" width="1920" height="390" alt="GDG on Campus Riverside City College">
+  <img class="cover__lockup cover__lockup--dark" src="../../../assets/gdg-on-campus-stacked-dark.svg" width="960" height="1330" alt="GDG on Campus Riverside City College">
+  <p class="eyebrow">This week</p>
+  <h1>What we did, and what we build next.</h1>
+  <p class="sub">The fall in two minutes, the organizer team, and our own hackathon in the spring.</p>
+  <div class="cover__step" aria-hidden="true"></div>
+  <a class="qr cover__qr" href="https://sam-t-g.github.io/rcc-gdg/slides/"><span class="qr__tile"><img src="2026-12-03-step-up-media/qr-slides.svg" width="37" height="37" alt="QR code for every deck from this fall"></span><span class="label">Every deck from this fall</span></a>
+  <p class="notice">GDG on Campus Riverside City College is an independent group; our activities and the opinions expressed here should in no way be linked to Google, the corporation.</p>
+  <aside class="notes"><p>Say: “We’re an independent group. Our activities and opinions aren’t Google’s.” Then: “Three things today. A quick look back, the seats we’re making official with Google, and the big one: our own hackathon next semester.”</p><p>Up while people arrive. The QR is the slides menu with every deck from this fall.</p><p class="bridge">First, what we actually did since September.</p></aside>
+</section>
+
+<section class="slide" data-kind="card" data-move="arrive" data-surface="mint" aria-label="The fall">
+  <h2>Seven meetings this fall.</h2>
+  <div class="card">
+    <p class="label">What we covered</p>
+    <ol class="card__lines">
+      <li>Sep 24 · GDG and the I/O trip</li>
+      <li>Oct 1, 8 · Resume, STAR, vibe coding</li>
+      <li>Oct 15, 29 · Invent it, build it</li>
+      <li>Nov 12 · DevFest, GEAR, Cutie Hack</li>
+      <li>Nov 19 · Stand out to transfer</li>
+    </ol>
+  </div>
+  <div class="card__side">
+    <a class="qr" href="https://sam-t-g.github.io/rcc-gdg/slides/"><span class="qr__tile"><img src="2026-12-03-step-up-media/qr-slides.svg" width="37" height="37" alt="QR code for the slides menu"></span><span class="label">Every deck, to look back at</span></a>
+  </div>
+  <aside class="notes"><p>Say: “Seven meetings. Every one of these decks is live at that QR if you missed one.” Don’t read each line; point at two or three.</p><p>From the repo’s status table: 09-24 first meeting, 10-01 LinkedIn and resume, 10-08 STAR and vibe coding, 10-15 invent a product (no code), 10-29 build something with AI (teams built ways for students to take part in a lecture, live), 11-12 opportunities (DevFest LA, Get into GEAR, Cutie Hack, the STEM app), 11-19 stand out before you transfer.</p><p>[TBD: attendance numbers, if Sam wants one on this slide. Bevy has them; no meeting notes were filed, so the repo doesn’t.]</p><p class="bridge">Here’s what that adds up to for you.</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="arrive" data-layout="tiles" aria-label="What you can do now">
+  <h2>What you can do now that you couldn’t in August.</h2>
+  <ol class="beats">
+    <li data-beat><span class="body">Tell your story.<span class="detail">A STAR answer and a resume that says what you did.</span></span></li>
+    <li data-beat><span class="body">Pitch an idea.<span class="detail">From a real problem to a 60-second pitch.</span></span></li>
+    <li data-beat><span class="body">Build with AI.<span class="detail">A working app, as a team, inside one meeting.</span></span></li>
+    <li data-beat><span class="body">Know what to apply for.<span class="detail">Research, internships, hackathons, and their dates.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say each one as the tile lands. “Every one of these is something a hackathon asks you to do in one day: a team, a problem, a build, and a pitch. That’s where we’re going.”</p><p>Tiles map to 10-01 and 10-08 (story), 10-15 (pitch), 10-29 (build), 11-12 and 11-19 (apply).</p><p>Words only: the slide before carries the QR to every deck, and these four are skills, not things to photograph.</p><p class="bridge">To pull off something that big, the club needs more people running it.</p></aside>
+</section>
+
+<!-- TURN: organizers ====================================================== -->
+
+<section class="slide" data-kind="statement" data-move="tension" data-surface="forest" data-layout="poster" aria-label="Organizers">
+  <p class="eyebrow">Leadership</p>
+  <h2>Next year, more of you run this club, officially.</h2>
+  <p class="sub" data-beat>Officers become GDG on Campus Organizers, recognized by Google’s program.</p>
+  <aside class="notes"><p>Say: “Right now the chapter runs on very few people. We’re making the officer seats official GDG on Campus Organizer roles with Google, not just club titles.”</p><p>Press once for the second line.</p><p>How it works, from Google’s GDG help pages (found by search 2026-12-03, not opened; confirm before quoting): only the primary organizer and co-organizers are “official” organizers in the GDG program, and only they get the official organizer channels. On Bevy, the lead adds co-organizers to the chapter. Our constitution already says officers who lead events on Bevy hold the title “GDG on Campus Organizer” with Google (docs/00-charter/constitution.md). The organizer list on the chapter page is public, so adding someone publishes their name.</p><p>[TBD: which seats and who. Sam’s call; see the seats slide.]</p><p class="bridge">So what does that title actually get you?</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="tension" data-surface="mint" data-layout="tiles" aria-label="What organizers get">
+  <h2>What you get as an organizer.</h2>
+  <ol class="beats">
+    <li data-beat><span class="body">A title Google recognizes.<span class="detail">A badge on your Google Developer Profile.</span></span></li>
+    <li data-beat><span class="body">Google’s community team.<span class="detail">Hangouts, office hours, mentors.</span></span></li>
+    <li data-beat><span class="body">Backing for our events.<span class="detail">Sponsorship, Cloud credits, speakers.</span></span></li>
+    <li data-beat><span class="body">First word on programs.<span class="detail">Like Get into GEAR and Get Certified.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say: “Four things. A real title. A direct line to Google’s community team. Help paying for and staffing our events. And you hear about programs before anyone else.”</p><p>Sources. Badge: developers.google.com/profile/badges/community/gdg/GDGoC/organizer, “Earn this badge when you organize a Google Developer Group on Campus” (by search, 2026-12-03). Community team: the 2026-27 North America GDG on Campus onboarding (Aug 20), bi-monthly North America GDG on Campus hangouts, a monthly North America newsletter, office hours with Google’s community managers, subregional GDG mentors, and a monthly Pacific region check-in call (all from Sam’s organizer email). Event support: the North America event sponsorship form (goo.gle/request-event-support) for sponsorship and reimbursement, Google Cloud credits for community event workshops, and speaker matching with Googlers and Google Developer Experts on Advocu (November 2026 newsletter). Programs: Get into GEAR and Get Certified Special Edition came through organizer emails (newsletters, Sept to Nov 2026).</p><p>Don’t promise: Cloud credits or certification vouchers for organizers personally, swag, or I/O tickets. No official source lists those as organizer perks. Google Developer Program premium credits now come with Google AI Pro or Ultra, not with the organizer role.</p><p>Words only: four short tiles; the photo comes next.</p><p class="bridge">One thing that did happen last May.</p></aside>
+</section>
+
+<section class="slide" data-kind="photo" data-move="tension" data-layout="framed" aria-label="The GDG Summit">
+  <div class="photo__text">
+    <p class="eyebrow">Last May</p>
+    <h2>Google hosted organizers at the GDG Summit, next to I/O.</h2>
+    <p class="sub">A room of people who run chapters like ours. Not promised for next year, but this is the network.</p>
+  </div>
+  <figure class="photo" data-source="google">
+    <img src="2026-12-03-step-up-media/gdg-na-summit-2026.jpg" width="1600" height="900" alt="Hundreds of GDG organizers waving from a packed auditorium under a big screen reading Google Developer Groups North America Summit 2026.">
+    <figcaption class="credit">Photo: Google, shared with the chapter</figcaption>
+  </figure>
+  <aside class="notes"><p>Say: “I went to this in May as an organizer. Google set up the stay. It’s not guaranteed every year, so I’m not promising it, but it’s what the network looks like.” [Sam: check this line says what you want to say about the trip.]</p><p>From Sam’s email: Google’s community team sent the hotel confirmation for “GDG Summit &amp; Google I/O 2026” (May 2026). A Towson University GDG on Campus lead posted the same summit, so other US organizers went too. Same photo as the 09-24 deck.</p><p class="bridge">Now the part that’s less fun but matters.</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="tension" data-surface="sand" aria-label="What it asks">
+  <h2>What it asks of you.</h2>
+  <ol class="beats">
+    <li data-beat><span class="body">Six events a year.<span class="detail">At least half Google tech. Weekly meetings already get us there.</span></span></li>
+    <li data-beat><span class="body">Everything goes through Bevy.<span class="detail">Publish it, check people in there, and send the survey after.</span></span></li>
+    <li data-beat><span class="body">Your name goes public.<span class="detail">Organizers are listed on our chapter page.</span></span></li>
+    <li data-beat><span class="body">Google’s terms and code of conduct.<span class="detail">Renewed every year.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say: “Here’s the deal. Six events a year, half of them on Google tech. Everything runs through Bevy. Your name is public on the chapter page. And you agree to Google’s terms every year.”</p><p>Sources, North America newsletter (November 2026): “baseline commitment of 6 events per year (including your flagship DevFest or Build with AI campaigns) with 50% Google-related content”; post-event surveys need 100% completion and receipts go in within 60 days, or sponsorship slows down; use Bevy for every check-in so attendees get their Google Developer Program benefits; renew the terms and conditions for 2027. Public names: docs/00-charter/officer-roles.md (the chapter page’s organizer list is public). Code of conduct: gdg.community.dev/participation-terms/.</p><p>If someone doesn’t want their name public, they can still hold a club seat without a Bevy organizer listing.</p><p>Words only: four obligations, said plainly.</p><p class="bridge">Here are the seats.</p></aside>
+</section>
+
+<section class="slide" data-kind="card" data-move="tension" data-surface="sun" aria-label="The seats">
+  <h2>The seats we’re filling.</h2>
+  <div class="card">
+    <p class="label">Officer seats</p>
+    <ol class="card__lines">
+      <li>President · lead organizer</li>
+      <li>Vice President · our events</li>
+      <li>Secretary · notes and check-in</li>
+      <li>Treasurer · budget and funding</li>
+      <li>ICC Rep, Outreach · RCC, socials</li>
+    </ol>
+  </div>
+  <div class="card__side">
+    <p>Officers who run events get organizer access on Bevy.</p>
+    <p>One person can hold more than one seat.</p>
+  </div>
+  <aside class="notes"><p>Say: “These are the seats. RCC requires a president, a treasurer, and an ICC rep. The rest are ours. Every officer who runs events becomes a Google organizer on Bevy.”</p><p>From docs/00-charter/officer-roles.md: President (lead organizer, organizer of record with Google), Vice President (event pipeline, Demo Day, the Solutions Challenge track), Secretary (notes, attendance, Bevy check-in), Treasurer (budget, ASRCC funding each spring), ICC Representative (ICC meets Mondays 9:30 AM, under three absences a semester), plus an Outreach lead (Discord and Instagram). RCC requires President, Treasurer, ICC Rep, and a faculty advisor.</p><p>[TBD: who is taking which seat, and whether elections happen before the semester ends (calendar row “Officer elections” is still TBD). Don’t name anyone on screen without their OK.]</p><p class="bridge">Here’s the first big thing that team builds.</p></aside>
+</section>
+
+<!-- WORK: the hackathon =================================================== -->
+
+<section class="slide" data-kind="statement" data-move="work" data-surface="ink" data-layout="poster" aria-label="The hackathon">
+  <p class="eyebrow">Spring 2027</p>
+  <h2>We host our own hackathon at RCC.</h2>
+  <p class="sub" data-beat>With Google’s backing, built and run by this club.</p>
+  <aside class="notes"><p>Say: “This is the goal for next semester. Not going to someone else’s hackathon. Hosting ours, here.”</p><p>Press once for the second line.</p><p>Why it fits: every skill on the recap slide is a hackathon skill. A US example from Google’s November newsletter: GDG on Campus Morehouse, a brand-new chapter in June, ran the Georgia 311 Challenge with the City of Mableton by October 30, with GDG on Campus UGA as cohost; nine teams pitched to the mayor.</p><p class="bridge">Here’s what Google gives a chapter that hosts one.</p></aside>
+</section>
+
+<section class="slide" data-kind="card" data-move="work" data-surface="mint" aria-label="What Google gives">
+  <h2>What Google gives us.</h2>
+  <div class="card">
+    <p class="label">If we ask early</p>
+    <ol class="card__lines">
+      <li>A hackathon-in-a-box guide</li>
+      <li>Prize money we apply for</li>
+      <li>Sponsorship for the day</li>
+      <li>Cloud credits for hackers</li>
+      <li>Googlers as speakers</li>
+    </ol>
+  </div>
+  <div class="card__side">
+    <p>Last summer’s version was Build with Gemma, a one-day hackathon.</p>
+    <p>Most of it needs 3 to 6 weeks’ notice.</p>
+  </div>
+  <aside class="notes"><p>Say: “Google already runs this for chapters. Last summer it was Build with Gemma: a guide for a one-day hackathon, prize money you apply for, and sponsorship. Plus Cloud credits and speakers. The catch is you have to ask early.”</p><p>Sources, all from Google’s emails to GDG on Campus organizers. Build with Gemma (2026-06-29): “Hackathon in a Box” organizer guide (Kaggle template to judging best practices), June and July only, tag the Bevy event “hackathon”, at least 3 weeks before: request event sponsorship (goo.gle/request-event-support) and apply for hackathon prize funding; prizes paid through Payoneer, under-18 winners need a signed parent form. Cloud credits: “available for community events” through the same form, with each workshop’s start time; attendees claim them live, in a window of at most 12 hours; not compatible with AI Studio billing (November newsletter). Speakers: Googlers and Google Developer Experts through a call for papers on Advocu; GDEs need 4 to 6 weeks for travel approval. Every DevFest must have a hands-on workshop or hackathon on Google’s AI and Cloud stack, so a hackathon counts as our flagship.</p><p>[TBD: which campaign Google runs in spring 2027 (Build with AI ran through May 2026 last year; no 2027 dates found). Ask Google’s North America community team in January.] Example: GDG on Campus Maryland ran a Build with AI Hackathon in April 2026 with Google Cloud credits (Bevy listing, by search).</p><p class="bridge">Google isn’t the only one we can ask.</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="work" data-layout="tiles" aria-label="Who else helps">
+  <h2>Who else can back it.</h2>
+  <ol class="beats">
+    <li data-beat><span class="body">MLH Hack Days.<span class="detail">Major League Hacking backs one-day hackathons, 3 to 12 hours.</span></span></li>
+    <li data-beat><span class="body">ASRCC.<span class="detail">Student government funds club events; our treasurer asks.</span></span></li>
+    <li data-beat><span class="body">A local partner.<span class="detail">A city office or an RCC department brings a real problem.</span></span></li>
+    <li data-beat><span class="body">Devpost.<span class="detail">Where teams turn in projects and judges score them.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say: “Major League Hacking runs most student hackathons in the US, and it backs one-day events. ASRCC funds clubs. A partner gives us a real problem, like the professors who asked for the STEM app. And Devpost runs the judging.”</p><p>MLH (search snippets, not opened; confirm on mlh.com before quoting numbers): Hack Days are in person, one day, 3 to 12 hours, applied for through MLH’s OrganizerHQ; MLH’s page is summarized as reimbursing up to $350 for food and costs plus $7 per checked-in hacker. A full MLH Member Event needs 24 hours with the venue open overnight and prefers 150+ hackers, so it’s a stretch for a first event. Google’s September hangout recap pointed organizers to MLH’s season calendar.</p><p>ASRCC: docs/02-operations/asrcc-funding.md. [TBD: the FY 2026-27 allocation result.] Partner idea: the STEM app professors (11-12 deck), or the City of Riverside, like Morehouse’s Georgia 311 Challenge with Mableton.</p><p>Words only: four kinds of backers; there’s no one picture of them.</p><p class="bridge">Here’s how the next five months could go.</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="work" data-surface="sand" data-layout="flow" aria-label="The timeline">
+  <h2>Five months, starting this month.</h2>
+  <div class="flow-head"><p class="label">When</p><p class="label">Lock in</p><p class="label">Also</p></div>
+  <ol class="beats">
+    <li data-beat><span class="body"><span class="flow__signal">Dec</span><span class="flow__lead">The date and the team</span><span class="flow__entry">Our advisor holds the room.</span></span></li>
+    <li data-beat><span class="body"><span class="flow__signal">Jan</span><span class="flow__lead">Bevy page, ask Google</span><span class="flow__entry">Apply to MLH, draft the budget.</span></span></li>
+    <li data-beat><span class="body"><span class="flow__signal">Feb, Mar</span><span class="flow__lead">Sponsors and sign-ups</span><span class="flow__entry">Speakers, judges, the theme.</span></span></li>
+    <li data-beat><span class="body"><span class="flow__signal">Apr</span><span class="flow__lead">Send Google’s form</span><span class="flow__entry">3+ weeks out. Food, walk-through.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say: “Five months sounds like a lot. It isn’t. The date, the room, and the team have to happen before winter break.”</p><p>Timeline follows MLH’s organizer guide (guide.mlh.io, by search): set the date, purpose, team, and venue 4 to 9 months out; sponsorship and a budget around 4 months; marketing, judges, mentors, and food about 3 months out. Google’s lead times: sponsorship and prize funding 3 weeks before (Build with Gemma), GDE travel 4 to 6 weeks, Cloud credits need the event published first. Rooms: students can’t book 25Live, so the advisor does (docs/02-operations/room-booking.md).</p><p>Spring 2027 classes start Feb 16 (RCCD calendar). Spring break is mid April. [TBD: the date. Late April or May keeps it clear of spring break and finals; Sam’s call with the team.]</p><p>Words only on the slide: the same plan as a drawn timeline is in the meeting plan (2026-12-03-step-up-media/hackathon-timeline.svg), too small to read from the back of the room.</p><p class="bridge">Five months of work needs a team.</p></aside>
+</section>
+
+<section class="slide" data-kind="card" data-move="work" data-surface="sun" aria-label="The hackathon team">
+  <h2>The hackathon team.</h2>
+  <div class="card">
+    <p class="label">Five jobs, plus a lead</p>
+    <ol class="card__lines">
+      <li>Sponsors · Google, prizes</li>
+      <li>Venue · room, Wi-Fi, food</li>
+      <li>Outreach · flyers, sign-ups</li>
+      <li>Judging · theme, rules</li>
+      <li>Hackers · mentors, check-in</li>
+    </ol>
+  </div>
+  <div class="card__side">
+    <p>A lead holds the date and the go call. Each job gets an organizer, with members helping.</p>
+    <p>New to this? Pair up with someone who isn’t.</p>
+  </div>
+  <aside class="notes"><p>Say: “Six jobs. Each one gets an organizer, and anyone can help. If you’ve never done it, pair with someone who has.”</p><p>The split is the usual one for student hackathons (logistics, sponsorship, marketing, tech and judging, hacker experience); MLH’s organizer guide has a section for each. Venue and food works with the Treasurer and the advisor (25Live, requisitions). Google and sponsors owns the event support form and the Advocu call for speakers.</p><p>[TBD: who takes each job. Sign-up happens on the last slide.]</p><p class="bridge">Before anyone signs up, we need to decide four things together.</p></aside>
+</section>
+
+<section class="slide" data-kind="beats" data-move="work" data-surface="forest" data-layout="tiles" aria-label="Decide together">
+  <h2>Four calls we make as a club.</h2>
+  <ol class="beats">
+    <li data-beat><span class="body">How long?<span class="detail">One afternoon, a full day, or overnight.</span></span></li>
+    <li data-beat><span class="body">Who comes?<span class="detail">RCC only, or open to other colleges too.</span></span></li>
+    <li data-beat><span class="body">What problem?<span class="detail">Open theme, or one real problem from a partner.</span></span></li>
+    <li data-beat><span class="body">How big?<span class="detail">30 people or 100 changes the room, food, and budget.</span></span></li>
+  </ol>
+  <aside class="notes"><p>Say each question, then ask the room for a show of hands on each before the clock starts.</p><p>What each choice changes. Length: under 12 hours fits an MLH Hack Day and a normal room booking; overnight needs the venue open all night and more food. Who: opening it to other colleges (Norco, Moreno Valley, UCR) brings more people and is what MLH Member Events require; it also means more outreach. Problem: a partner problem (the STEM app professors, a city office) gives teams a real audience, like Morehouse’s Georgia 311 Challenge. Size: MLH’s guide puts food at about $8 to $10 a meal and $10 for snacks per person, shirts $5 to $8 each, prizes $25 to $75 per challenge (older figures; by search).</p><p>Words only: these are open questions for the room.</p><p class="bridge">Talk it over with the people around you.</p></aside>
+</section>
+
+<section class="slide" data-kind="clock" data-move="work" data-room data-timer="480" data-surface="sun" aria-label="Talk it over">
+  <p class="eyebrow">In groups</p>
+  <h2>Pick your answer to all four.</h2>
+  <div class="clock"><p class="clock__digits">8:00</p><span class="clock__rail"><span class="clock__fill"></span></span><p class="clock__hint">One person per group reports back.</p></div>
+  <aside class="notes"><p>Press T to start. Groups of three or four. Walk around. When it hits zero, each group says its four answers in one breath; write them on the board.</p><p class="bridge">Last thing: pick where you want to help.</p></aside>
+</section>
+
+<!-- ASK =================================================================== -->
+
+<section class="slide" data-kind="ask" data-move="ask" data-room aria-label="Pick your seat">
+  <div class="ask__main">
+    <p class="eyebrow">Before you go</p>
+    <h2>Pick your seat for spring.</h2>
+    <p class="sub">Tell me one officer seat or one hackathon job you want.</p>
+    <p class="ask__meta">Spring classes start Feb 16</p>
+  </div>
+  <a class="qr" href="https://gdg.community.dev/gdg-on-campus-riverside-city-college-riverside-united-states/"><span class="qr__tile"><img src="2026-12-03-step-up-media/qr-bevy.svg" width="45" height="45" alt="QR code for the chapter's Bevy page"></span><span class="label">Join the chapter on Bevy</span></a>
+  <div class="ask__foot">
+    <p class="notice">GDG on Campus Riverside City College is an independent group; our activities and the opinions expressed here should in no way be linked to Google, the corporation.</p>
+    <img class="ask__lockup ask__lockup--light" src="../../../assets/gdg-on-campus-horizontal-light.svg" width="1920" height="390" alt="GDG on Campus Riverside City College">
+    <img class="ask__lockup ask__lockup--dark" src="../../../assets/gdg-on-campus-stacked-dark.svg" width="960" height="1330" alt="GDG on Campus Riverside City College">
+  </div>
+  <aside class="notes"><p>Say: “Before you leave, tell me one seat or one job you want. You can change your mind. And join us on Bevy if you haven’t, because that’s how Google counts us.”</p><p>[TBD: whether Dec 10 Demo Day is still on (calendar.md), and if so, say it here. How people sign up: in person, the Discord, or a form.]</p><p>Leave this up for questions.</p></aside>
+</section>
+
+</main>
+</body>
+</html>

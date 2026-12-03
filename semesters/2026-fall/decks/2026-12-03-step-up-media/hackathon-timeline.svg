@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Google Sans, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="60" y="70" font-size="34" fill="#575a58" letter-spacing="3">FIVE MONTHS, BACKWARD FROM THE DAY</text>
+  <line x1="60" y1="150" x2="1540" y2="150" stroke="#1e201e" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#00732d">
+    <circle cx="150" cy="150" r="16"/>
+    <circle cx="400" cy="150" r="16"/>
+    <circle cx="650" cy="150" r="16"/>
+    <circle cx="900" cy="150" r="16"/>
+    <circle cx="1150" cy="150" r="16"/>
+  </g>
+  <circle cx="1420" cy="150" r="34" fill="#e09f2e"/>
+  <g font-size="44" font-weight="700" fill="#1e201e" text-anchor="middle">
+    <text x="150" y="122">Dec</text>
+    <text x="400" y="122">Jan</text>
+    <text x="650" y="122">Feb</text>
+    <text x="900" y="122">Mar</text>
+    <text x="1150" y="122">Apr</text>
+    <text x="1420" y="100">The day</text>
+  </g>
+  <g fill="#e8f0e9">
+    <rect x="40" y="200" width="225" height="660" rx="22"/>
+    <rect x="290" y="200" width="225" height="660" rx="22"/>
+    <rect x="540" y="200" width="225" height="660" rx="22"/>
+    <rect x="790" y="200" width="225" height="660" rx="22"/>
+    <rect x="1040" y="200" width="225" height="660" rx="22"/>
+  </g>
+  <rect x="1290" y="200" width="270" height="660" rx="22" fill="#ffe5c0"/>
+  <g font-size="31" fill="#1e201e">
+    <text x="60" y="260">Pick the date,</text>
+    <text x="60" y="300">size, and length</text>
+    <text x="60" y="380">Fill the team</text>
+    <text x="60" y="460">Hold the room</text>
+    <text x="60" y="500">with our advisor</text>
+
+    <text x="310" y="260">Publish it</text>
+    <text x="310" y="300">on Bevy</text>
+    <text x="310" y="380">Ask Google's</text>
+    <text x="310" y="420">community team</text>
+    <text x="310" y="500">Apply to MLH</text>
+    <text x="310" y="580">Draft the budget</text>
+
+    <text x="560" y="260">Classes start</text>
+    <text x="560" y="300">Feb 16</text>
+    <text x="560" y="380">Line up sponsors</text>
+    <text x="560" y="420">and prizes</text>
+    <text x="560" y="500">Find Googler and</text>
+    <text x="560" y="540">GDE speakers</text>
+
+    <text x="810" y="260">Open sign-ups</text>
+    <text x="810" y="340">Book judges</text>
+    <text x="810" y="380">and mentors</text>
+    <text x="810" y="460">Pick the theme</text>
+    <text x="810" y="500">and the tracks</text>
+
+    <text x="1060" y="260">Support form in</text>
+    <text x="1060" y="300">3+ weeks ahead</text>
+    <text x="1060" y="380">Order the food</text>
+    <text x="1060" y="460">Walk through</text>
+    <text x="1060" y="500">the whole day</text>
+
+    <text x="1310" y="260">Check in on Bevy</text>
+    <text x="1310" y="340">Build, demo,</text>
+    <text x="1310" y="380">judge</text>
+    <text x="1310" y="460">Survey and</text>
+    <text x="1310" y="500">receipts after</text>
+  </g>
+  <text x="1310" y="820" font-size="28" fill="#4f3400">Date not set yet</text>
+</svg>
