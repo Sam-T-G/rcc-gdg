@@ -107,6 +107,8 @@ Three more devices (2026-09-29, [presentation.md §13.12](../docs/04-brand/desig
 
 For a deck that wants more motion and the scene types: put `data-expressive` on `<main class="deck">`, load `expressive/expressive.css` after `deck.css`, and `expressive/scenes.js` before `deck.js` (plus `expressive/scenes-three.js` as a module with the Three.js import map, or `expressive/scenes-map.js`, only if the deck uses them). The 10-29 deck is the worked example. Rules: motion.md §5.13; scenes and their markup: presentation.md §13.14.
 
+For a slide built from the component library: load `../../../library/core.css` and the family stylesheets you use after `deck.css`, then write `<section class="slide" data-kind="frame" ...>` holding one `<div class="lib-stage"><div class="lib-frame ...">`. Inside, place pieces in 1600 x 900 frame pixels (`library/README.md`). `deck.css` lifts library text to the room's floors (headings 60, body 34, mono labels 27 frame pixels), and `check.mjs` still checks floors, margins, and the rail band, so keep words between y 110 and 795 and x 80 and 1520. `data-beat` works on any piece, and `data-surface` should match the ground so the ledger and rail stay readable. The 12-03 deck is the worked example.
+
 ## Presenter view, phone remote, run sheet
 
 [presentation.md §13.13](../docs/04-brand/design-system/presentation.md) has the rules. In a deck:

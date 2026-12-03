@@ -754,3 +754,17 @@ body {
   .w__in, .blk__in { transform: none !important; }
   .photo :is(img, video) { animation: none !important; clip-path: none !important; }
 }
+
+/* --- frame: a composition from the component library (library/README.md) ---
+   The slide hands its whole stage to a .lib-stage, whose --u is 1/1600 of the
+   width (frame pixels). The room's floors still hold, restated in frame
+   pixels: headings 60, body 34, mono labels 27 (presentation.md §13.3). The
+   pieces below are smaller on a page, so a deck lifts them to the floor.
+   Keep words clear of the chrome: y 110 to 795 and x 80 to 1520. */
+.slide[data-kind="frame"] { padding: 0; display: block; }
+.slide[data-kind="frame"] > .lib-stage { position: absolute; inset: 0; width: auto; aspect-ratio: auto; }
+.slide[data-kind="frame"] :is(.ed-kicker, .ed-byline, .ed-num, .ed-toc__d, .po-label, .po-gantt__head > div, .po-key, .po-bar, .po-stripes i, .st-card__d, .st-sticker, .st-stamp, figcaption, .ed-table th) { font-size: calc(var(--u) * 27); }
+.slide[data-kind="frame"] :is(.ed-dek, .ed-features p, .ed-months p, .ed-months p b, .ed-steps b, .ed-steps span, .ed-table td, .ed-glance span, .ed-toc__t,
+  .st-body, .st-hand, .st-card__t, .st-note h3, .st-note p, .st-checks,
+  .po-sub, .po-blocks p, .po-gantt__row > b, .po-chart li, .po-stats span, .lib-notice) { font-size: calc(var(--u) * 34); }
+.slide[data-kind="frame"] .lib-notice { max-width: calc(var(--u) * 1400); line-height: 1.3; }

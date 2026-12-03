@@ -169,7 +169,7 @@ const info = await evaluate(`(() => {
     }),
   }));
 })()`);
-const KINDS = ['cover', 'statement', 'contrast', 'beats', 'card', 'compress', 'figure', 'clock', 'rail', 'photo', 'grid', 'demo', 'scene', 'ask'];
+const KINDS = ['cover', 'statement', 'contrast', 'beats', 'card', 'compress', 'figure', 'clock', 'rail', 'photo', 'grid', 'demo', 'scene', 'ask', 'frame'];
 const MOVES = ['arrive', 'tension', 'work', 'turn', 'ask'];
 check(info.every((s) => KINDS.includes(s.kind)), `every slide has a known data-kind (${info.length} slides)`);
 check(info.every((s) => MOVES.includes(s.move)), 'every slide has a known data-move');
@@ -208,7 +208,9 @@ console.log('floors and overflow (1920 x 1080, every beat revealed)');
 const layout = await evaluate(`(() => {
   const deck = document.querySelector('.deck'), u = deck.clientWidth / 1920, dr = deck.getBoundingClientRect();
   const slides = [...deck.querySelectorAll(':scope > .slide')], out = [];
-  const LEDGER = '.eyebrow, .label, .ledger, .counter, .compress__unit, .rung__label small, .rung__here, .credit, .hl-key';
+  // A frame slide (library/README.md) has its own mono labels; they keep the ledger floor.
+  const LEDGER = '.eyebrow, .label, .ledger, .counter, .compress__unit, .rung__label small, .rung__here, .credit, .hl-key, '
+    + '.slide[data-kind="frame"] :is(.ed-kicker, .ed-byline, .ed-num, .ed-toc__d, .po-label, .po-gantt__head, .po-key, .po-bar, .po-stripes i, .st-card__d, .st-sticker, .st-stamp, figcaption, .ed-table th)';
   slides.forEach((s, i) => {
     slides.forEach((o) => o.classList.toggle('is-current', o === s));
     s.querySelectorAll('[data-beat]').forEach((b) => b.classList.remove('is-pending'));
