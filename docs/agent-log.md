@@ -22,7 +22,7 @@ Remove a line once it is answered and note the answer in that day's entry.
 - `1389a1a`: new deck `semesters/2026-fall/decks/2026-12-03-step-up.html` (16 slides) at Sam's request. It covers the fall in review, officers becoming official GDG on Campus Organizers (what it gets you, what it asks, the seats from `officer-roles.md`), and our own Google-backed hackathon in Spring 2027. The hackathon section has what Google gives, other backers, a five-month timeline, six team jobs, four decisions for the room, and an 8-minute group talk. Organizer and hackathon facts come from Google's NA organizer emails: the 2026-08-21 onboarding follow-up, the 2026-09-25 hangout recap, the 2026-06-29 Build with Gemma "Hackathon in a Box" email, and the November 2026 newsletter. That newsletter gives the 6-events-a-year baseline, the event sponsorship form, Cloud credits for events, and Advocu speakers. The GDG Summit photo is reused from the 09-24 deck.
 - `semesters/2026-fall/meetings/2026-12-03-plan.md`: run of show, what organizers get and owe, and the hackathon scaffold (timeline, Google's support, MLH Hack Day, team, rough budget, the room's decisions table). `calendar.md`: the 12-03 row now points at it in place of Defend It.
 
-**Decided:** Sam: the 12-03 meeting is a fall recap, the official organizer seats, and the Spring 2027 hackathon as the club's major goal.
+**Decided:** Sam: the 12-03 meeting is a fall recap, the official organizer seats, and the Spring 2027 hackathon as the club's major goal. Sam: decks and pages are built from the three-family library, shared with ACM. It loosens the closed archetype set, "no boxes or bands," the texture and dark-slide bans, and the 70% green share; the brand bright lines stand (decision log). Sam also asked for a warmer, more human voice across the repo: docs, slide and page copy, and the agent rules.
 
 **Issues:**
 
@@ -30,8 +30,10 @@ Remove a line once it is answered and note the answer in that day's entry.
 - No official source lists personal credits, swag, or I/O tickets as organizer perks, so the deck does not promise them.
 
 - Published at Sam's go to `decks/step-up/` (152 of 152 checks once cdnjs was allowed in a new personal cloud environment, `rcc-gdg`). Slides menu republished with 12-03 under This week (`8b578ad`). No speakers baked (no agent token in that session).
+- `a3414b3`: new `library/`, a mix-and-match component library at Sam's request. Sam found the one-recipe format uninspiring, asked for three directions, and kept all three: Editorial (magazine type), Studio (paper, tape, sticky notes), and Poster (color fields, giant numbers, diagrams). Every size is in 1600x900 frame pixels, so one frame scales as a slide, a thumbnail, or a page hero. Also new: `catalog.html` (every piece on 12-03 content), `mix.html` (the families mixed), and a README per family with markup. Checked in Chromium. Root README links it.
+- `5c410fa`: decision log row for the library.
 
-**Next:** Sam checks slide 6's Say: line and the ask slide's Demo Day note; republish after any edit. After the meeting, fill in the plan's decisions table and the seat and job owners (roles only unless consented). In January, email Google's NA community team about spring hackathon support and apply for an MLH Hack Day.
+**Next:** Sam checks slide 6's Say: line and the ask slide's Demo Day note; republish after any edit. After the meeting, fill in the plan's decisions table and the seat and job owners (roles only unless consented). In January, email Google's NA community team about spring hackathon support and apply for an MLH Hack Day. Library, in this order: (1) wire it into `deck-kit/` (a free-composition slide type that `check.mjs` accepts) and the page scripts, for GDG and then ACM (rcc-acm needs adding to the session); (2) rewrite presentation.md, visual-voice.md, documents.md, deck-kit/CLAUDE.md, and the CLAUDE.md voice rules to match; (3) a humane rewrite of the existing docs, facts unchanged.
 
 ## 2026-11-19 · Sam (via Claude Code)
 
