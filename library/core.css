@@ -2,10 +2,9 @@
   GDG on Campus RCC · component library · core
 
   Load this first, then any of the three families you want on the page:
-    <link rel="stylesheet" href="library/core.css">
-    <link rel="stylesheet" href="library/editorial/editorial.css">
-    <link rel="stylesheet" href="library/studio/studio.css">
-    <link rel="stylesheet" href="library/poster/poster.css">
+  core.css, then editorial/editorial.css, studio/studio.css, poster/poster.css
+  (README.md has the link tags; they are not repeated here because the deck
+  bundler inlines this file and reads any tag in it as a local file to fetch).
 
   Every size in the library is written as calc(var(--u) * N), where N is pixels
   on a 1600 x 900 frame. On a normal page --u is 1px, so N is just pixels.
