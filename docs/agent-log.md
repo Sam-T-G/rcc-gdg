@@ -29,7 +29,9 @@ Remove a line once it is answered and note the answer in that day's entry.
 - Facts marked "by search" in the notes and plan (MLH Hack Day reimbursement, the badge and GDG help pages, MLH budget figures) were not opened, because that cloud session blocked developers.google.com, gdg.community.dev, and mlh.com. Openverse, Wikimedia, cdnjs, and the review relay were blocked too.
 - No official source lists personal credits, swag, or I/O tickets as organizer perks, so the deck does not promise them.
 
-**Next:** Sam checks slide 6's Say: line and the ask slide's Demo Day note, then publishes if wanted. After the meeting, fill in the plan's decisions table and the seat and job owners (roles only unless consented). In January, email Google's NA community team about spring hackathon support and apply for an MLH Hack Day.
+- Published at Sam's go to `decks/step-up/` (152 of 152 checks once cdnjs was allowed in a new personal cloud environment, `rcc-gdg`). Slides menu republished with 12-03 under This week (`8b578ad`). No speakers baked (no agent token in that session).
+
+**Next:** Sam checks slide 6's Say: line and the ask slide's Demo Day note; republish after any edit. After the meeting, fill in the plan's decisions table and the seat and job owners (roles only unless consented). In January, email Google's NA community team about spring hackathon support and apply for an MLH Hack Day.
 
 ## 2026-11-19 · Sam (via Claude Code)
 
