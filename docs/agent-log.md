@@ -12,8 +12,25 @@ Remove a line once it is answered and note the answer in that day's entry.
 - The 10-29 team docs are anyone-with-the-link edit, and their links are in this public repo (the deck's QRs). After the meeting: view-only, or new docs?
 - Get into GEAR: run it before the campaign ends 2026-11-20, or wait for Google's next round? Google asks for the free-access request 5 to 6 weeks before the event.
 - STEM support app: how many GDG teams, what each builds, and how a team's project plugs into the one app. Is the chemistry demo (Lewis dot and VSEPR) being built in another session part of it?
+- Spring 2027 hackathon: date, length, size, and who can come (the 12-03 room weighs in; plan `semesters/2026-fall/meetings/2026-12-03-plan.md`).
 
 <!-- newest entry below: add "## YYYY-MM-DD · Name (via Claude Code)" here and end it with a blank line -->
+## 2026-12-03 · Sam (via Claude Code)
+
+**Changed:**
+
+- `1389a1a`: new deck `semesters/2026-fall/decks/2026-12-03-step-up.html` (16 slides) at Sam's request. It covers the fall in review, officers becoming official GDG on Campus Organizers (what it gets you, what it asks, the seats from `officer-roles.md`), and our own Google-backed hackathon in Spring 2027. The hackathon section has what Google gives, other backers, a five-month timeline, six team jobs, four decisions for the room, and an 8-minute group talk. Organizer and hackathon facts come from Google's NA organizer emails: the 2026-08-21 onboarding follow-up, the 2026-09-25 hangout recap, the 2026-06-29 Build with Gemma "Hackathon in a Box" email, and the November 2026 newsletter. That newsletter gives the 6-events-a-year baseline, the event sponsorship form, Cloud credits for events, and Advocu speakers. The GDG Summit photo is reused from the 09-24 deck.
+- `semesters/2026-fall/meetings/2026-12-03-plan.md`: run of show, what organizers get and owe, and the hackathon scaffold (timeline, Google's support, MLH Hack Day, team, rough budget, the room's decisions table). `calendar.md`: the 12-03 row now points at it in place of Defend It.
+
+**Decided:** Sam: the 12-03 meeting is a fall recap, the official organizer seats, and the Spring 2027 hackathon as the club's major goal.
+
+**Issues:**
+
+- Facts marked "by search" in the notes and plan (MLH Hack Day reimbursement, the badge and GDG help pages, MLH budget figures) were not opened, because that cloud session blocked developers.google.com, gdg.community.dev, and mlh.com. Openverse, Wikimedia, cdnjs, and the review relay were blocked too.
+- No official source lists personal credits, swag, or I/O tickets as organizer perks, so the deck does not promise them.
+
+**Next:** Sam checks slide 6's Say: line and the ask slide's Demo Day note, then publishes if wanted. After the meeting, fill in the plan's decisions table and the seat and job owners (roles only unless consented). In January, email Google's NA community team about spring hackathon support and apply for an MLH Hack Day.
+
 ## 2026-11-19 · Sam (via Claude Code)
 
 **Changed:** `a9c9563`: the 11-19 stand-out deck was reordered at Sam's request. The new order: why it matters (the UC transfer application has 20 activity entries and 4 PIQs, checked on UC's transfer guide), all four options in one photo grid, each one up close (research, jobs and internships, transfer programs, hackathons), what each one gets you and who it helps most, then a where-do-you-want-to-end-up tiles slide (grad school or AI research, software or engineering job, medicine or health, not sure), the four semesters, and the date cards. The Jan 6 statement slide is gone. 21 slides, check.mjs 170 of 170, Playwright 5 of 5. Plan run of show updated. New photo `tutoring.jpg` (CC BY 2.0).
