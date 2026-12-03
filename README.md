@@ -45,6 +45,7 @@ This repo is the club's memory. It holds the rules for running the club, the pla
 | [assets/](assets/gdg-on-campus-horizontal-light.svg) | Logos and brand files (SVG and PNG, under 1 MB each) |
 | [templates/](templates/README.md) | Blank meeting notes, event plans, run sheets, retros, decision records, and more |
 | [deck-kit/](deck-kit/README.md) | The slide deck kit: stylesheet, engine, the blank weekly deck that `scripts/new-deck.sh` fills from a session card, a finished example, and its check |
+| [library/](library/README.md) | The component library for decks and pages, in three families you can mix: Editorial, Studio, and Poster. Open `library/catalog.html` to browse it |
 | [semesters/](semesters/README.md) | One folder per semester, created from `semesters/_template/` |
 | [scripts/](scripts/check.sh) | `new-semester.sh`, `new-event.sh`, `new-meeting.sh`, `new-deck.sh`, `check.sh`, and `publish-site.sh` |
 

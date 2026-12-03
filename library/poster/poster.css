@@ -1,0 +1,100 @@
+/*
+  Poster family (po-). Loud from the back of the room: full-bleed fields of the
+  club green and sun yellow, giant numerals, and diagrams that are the whole
+  point of the frame. Built for decks and page heroes, not for long reading.
+  Docs and markup for every piece: README.md here.
+*/
+
+/* ---------- Fields (grounds) ---------- */
+.po-field { background: var(--lib-mist); color: #0d1f12; }
+.po-field--green { background: var(--lib-green); color: #fff; }
+.po-field--deep { background: var(--lib-green-deep); color: #fff; }
+.po-field--sun { background: var(--lib-sun); color: var(--lib-sun-ink); }
+.po-field--pale { background: var(--lib-green-pale); color: #06260f; }
+
+/* A frame split into two fields: put two children in it. --split is the
+   first field's share in frame pixels (default 1000 of 1600). */
+.po-split { position: absolute; inset: 0; display: grid; grid-template-columns: calc(var(--u) * var(--split, 1000)) 1fr; }
+.po-split > * { position: relative; overflow: hidden; padding: calc(var(--u) * 90) calc(var(--u) * 80); }
+.po-split--rows { grid-template-columns: none; grid-template-rows: calc(var(--u) * var(--split, 430)) 1fr; }
+
+/* A diagonal cut between two fields. */
+.po-diagonal { position: absolute; inset: 0; background: var(--c2, var(--lib-sun)); }
+.po-diagonal::before { content: ""; position: absolute; inset: 0; background: var(--c1, var(--lib-green)); clip-path: polygon(0 0, var(--cut, 68%) 0, calc(var(--cut, 68%) - 18%) 100%, 0 100%); }
+.po-diagonal > :not(.lib-at) { position: relative; }
+
+/* ---------- Type ---------- */
+.po-label { font: 600 calc(var(--u) * 18) / 1.2 var(--lib-mono); letter-spacing: .16em; text-transform: uppercase; }
+.po-head { font: 700 calc(var(--u) * 132) / .9 var(--lib-sans); letter-spacing: -.05em; margin: calc(var(--u) * 36) 0 0; }
+.po-head--m { font-size: calc(var(--u) * 92); letter-spacing: -.045em; }
+.po-head--s { font-size: calc(var(--u) * 64); letter-spacing: -.03em; }
+.po-sub { font: 400 calc(var(--u) * 30) / 1.35 var(--lib-sans); max-width: calc(var(--u) * 720); margin: calc(var(--u) * 36) 0 0; opacity: .9; }
+.po-giant { font: 700 calc(var(--u) * 760) / .74 var(--lib-sans); letter-spacing: -.08em; display: block; }
+.po-giant--m { font-size: calc(var(--u) * 440); }
+
+/* ---------- Stripes: a list as full-height vertical bands ---------- */
+.po-stripes { display: grid; grid-template-columns: repeat(var(--cols, 7), 1fr); height: 100%; }
+.po-stripes > div { position: relative; }
+.po-stripes i { position: absolute; top: calc(var(--u) * 48); left: 0; right: 0; text-align: center; font: normal 600 calc(var(--u) * 17) / 1.3 var(--lib-mono); letter-spacing: .06em; text-transform: uppercase; }
+.po-stripes span { position: absolute; left: 50%; bottom: calc(var(--u) * 60); transform: rotate(-90deg); transform-origin: left bottom; white-space: nowrap; font: 700 calc(var(--u) * 44) / 1 var(--lib-sans); letter-spacing: -.02em; }
+/* A green ramp that ends in sun, in order: give stripes .po-ramp-1 ... -7 */
+.po-ramp-1 { background: var(--lib-green); color: #fff; }
+.po-ramp-2 { background: var(--lib-green-mid); color: #fff; }
+.po-ramp-3 { background: var(--lib-green-bright); color: #06260f; }
+.po-ramp-4 { background: var(--lib-green-soft); color: #06260f; }
+.po-ramp-5 { background: var(--lib-green-pale); color: #06260f; }
+.po-ramp-6 { background: #ffe5c0; color: var(--lib-sun-ink); }
+.po-ramp-7 { background: var(--lib-sun); color: var(--lib-sun-ink); }
+
+/* ---------- Blocks: a 2 x 2 (or 3 x 1) grid of color fields, numbered ---------- */
+.po-blocks { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(var(--cols, 2), 1fr); grid-auto-rows: 1fr; }
+.po-blocks > div { position: relative; overflow: hidden; padding: calc(var(--u) * 56) calc(var(--u) * 64); }
+.po-blocks h3 { position: relative; font: 700 calc(var(--u) * 60) / 1 var(--lib-sans); letter-spacing: -.03em; max-width: calc(var(--u) * 520); margin: calc(var(--u) * 18) 0 0; }
+.po-blocks p { position: relative; font: 400 calc(var(--u) * 26) / 1.35 var(--lib-sans); max-width: calc(var(--u) * 460); margin: calc(var(--u) * 18) 0 0; }
+.po-blocks .po-blocks__n { position: absolute; right: calc(var(--u) * 40); bottom: calc(var(--u) * -40); font: 700 calc(var(--u) * 340) / 1 var(--lib-sans); letter-spacing: -.06em; opacity: .18; color: currentColor; }
+
+/* ---------- Gantt: workstreams across months ---------- */
+.po-gantt { --months: 6; }
+.po-gantt__head, .po-gantt__row { display: grid; grid-template-columns: calc(var(--u) * 220) 1fr; }
+.po-gantt__head > div { display: grid; grid-template-columns: repeat(var(--months), 1fr); font: 600 calc(var(--u) * 18) / 1 var(--lib-mono); letter-spacing: .14em; color: #4f6152; padding-bottom: calc(var(--u) * 16); text-transform: uppercase; }
+.po-gantt__row { align-items: center; height: calc(var(--u) * 84); border-top: 1px solid #c8d1c9; }
+.po-gantt__row > b { font: 600 calc(var(--u) * 24) / 1 var(--lib-sans); }
+.po-gantt__track { position: relative; height: 100%; }
+/* A bar: style="--from:0; --to:1.2" in months from the first column. */
+.po-bar {
+  position: absolute; top: calc(var(--u) * 16); height: calc(var(--u) * 52); border-radius: calc(var(--u) * 26);
+  left: calc(100% * var(--from, 0) / var(--months)); width: calc(100% * (var(--to, 1) - var(--from, 0)) / var(--months));
+  display: flex; align-items: center; padding: 0 calc(var(--u) * 22); box-sizing: border-box;
+  font: 500 calc(var(--u) * 20) / 1 var(--lib-sans); white-space: nowrap; overflow: hidden;
+  background: var(--lib-green); color: #fff;
+}
+.po-bar--deep { background: var(--lib-green-deep); }
+.po-bar--bright { background: var(--lib-green-bright); color: #06260f; }
+.po-bar--soft { background: var(--lib-green-soft); color: #06260f; }
+.po-bar--pale { background: var(--lib-green-pale); color: #06260f; }
+.po-bar--sun { background: var(--lib-sun); color: var(--lib-sun-ink); justify-content: center; }
+
+/* ---------- Stat strip: three to five big numbers in a row ---------- */
+.po-stats { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); }
+.po-stats > div { padding: calc(var(--u) * 34) calc(var(--u) * 40); border-right: 1px solid rgba(255,255,255,.25); }
+.po-stats > div:last-child { border-right: 0; }
+.po-stats b { display: block; font: 700 calc(var(--u) * 104) / .9 var(--lib-sans); letter-spacing: -.05em; }
+.po-stats span { font: 500 calc(var(--u) * 20) / 1.3 var(--lib-sans); }
+
+/* ---------- Bars: a horizontal bar chart. Real numbers only, sourced in notes. ---------- */
+.po-chart { list-style: none; padding: 0; margin: 0; }
+.po-chart li { display: grid; grid-template-columns: calc(var(--u) * 260) 1fr calc(var(--u) * 120); align-items: center; gap: calc(var(--u) * 20); height: calc(var(--u) * 76); font: 600 calc(var(--u) * 24) / 1 var(--lib-sans); }
+.po-chart i { display: block; height: calc(var(--u) * 48); width: calc(100% * var(--v) / var(--max, 100)); background: var(--lib-green); border-radius: 0 calc(var(--u) * 24) calc(var(--u) * 24) 0; }
+.po-chart li:first-child i { background: var(--lib-sun); }
+.po-chart b { font: 700 calc(var(--u) * 40) / 1 var(--lib-sans); letter-spacing: -.03em; text-align: right; }
+
+/* ---------- Ticker: a repeated phrase as a band ---------- */
+.po-ticker { overflow: hidden; white-space: nowrap; padding: calc(var(--u) * 22) 0; font: 700 calc(var(--u) * 56) / 1 var(--lib-sans); letter-spacing: -.03em; }
+.po-ticker span::after { content: "  ★  "; color: var(--tick, var(--lib-sun)); }
+
+/* ---------- Key: a small legend of color chips ---------- */
+.po-key { display: flex; flex-wrap: wrap; gap: calc(var(--u) * 26); list-style: none; padding: 0; margin: 0; font: 500 calc(var(--u) * 19) / 1 var(--lib-sans); }
+.po-key li { display: flex; align-items: center; gap: calc(var(--u) * 10); }
+.po-key i { width: calc(var(--u) * 26); height: calc(var(--u) * 26); border-radius: calc(var(--u) * 6); background: var(--c); }
+
+.po-field .lib-notice, .po-split .lib-notice { opacity: .85; }

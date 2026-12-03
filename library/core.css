@@ -1,0 +1,105 @@
+/*
+  GDG on Campus RCC · component library · core
+
+  Load this first, then any of the three families you want on the page:
+    <link rel="stylesheet" href="library/core.css">
+    <link rel="stylesheet" href="library/editorial/editorial.css">
+    <link rel="stylesheet" href="library/studio/studio.css">
+    <link rel="stylesheet" href="library/poster/poster.css">
+
+  Every size in the library is written as calc(var(--u) * N), where N is pixels
+  on a 1600 x 900 frame. On a normal page --u is 1px, so N is just pixels.
+  Inside .lib-stage, --u becomes 1/1600 of the stage's width, so a whole
+  composition scales with the screen and never reflows. That is what lets one
+  frame work as a slide, a thumbnail, and a hero on a page.
+
+  The three families are prefixed so they can sit side by side:
+    ed-  Editorial   (magazine type, rules, captions)
+    st-  Studio      (paper, tape, sticky notes, marker)
+    po-  Poster      (color fields, giant numbers, diagrams)
+  Each component carries its own colors and type, so a studio sticky note
+  dropped on a poster field still looks like itself. README.md has the rules
+  for mixing.
+*/
+
+:root {
+  --u: 1px;
+
+  /* Shared palette. Every family draws from this list and nothing else. */
+  --lib-ink: #1b1c1a;
+  --lib-ink-soft: #3f413d;
+  --lib-ink-quiet: #6b6d68;
+  --lib-paper: #f6f2e9;      /* warm editorial paper */
+  --lib-kraft: #efe6d2;      /* studio workbench */
+  --lib-white: #fffdf7;      /* paper cards and notes */
+  --lib-mist: #f4f6f2;       /* poster light field */
+  --lib-rule: #c9c3b4;
+
+  --lib-green: #00732d;      /* the club's primary green */
+  --lib-green-deep: #003a13;
+  --lib-green-mid: #0b8a3a;
+  --lib-green-bright: #34a853;
+  --lib-green-soft: #96d6a0;
+  --lib-green-pale: #cff1d3;
+  --lib-sun: #f9ab00;
+  --lib-sun-ink: #3a2800;
+  --lib-sun-pale: #fde59a;
+  --lib-apricot: #f7d9b5;
+  --lib-marker: #b3261e;     /* studio's red pen, annotations only */
+
+  --lib-sans: "Google Sans", "Helvetica Neue", Arial, sans-serif;
+  --lib-mono: "Google Sans Code", ui-monospace, Menlo, monospace;
+}
+
+/* ---------- The stage: a 16:9 frame that scales its contents ---------- */
+
+.lib-stage {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  font-family: var(--lib-sans);
+  color: var(--lib-ink);
+}
+.lib-stage > * { --u: calc(100cqw / 1600); }
+.lib-stage > .lib-frame { position: absolute; inset: 0; }
+
+/* A page-width band (for guides and pages), same components, no fixed ratio. */
+.lib-band {
+  position: relative;
+  font-family: var(--lib-sans);
+  color: var(--lib-ink);
+  padding: calc(var(--u) * 80);
+}
+
+/* ---------- Placement helpers ---------- */
+/* Absolute placement on a 1600 x 900 grid, in frame pixels:
+   style="--x:80; --y:120; --w:600"  (all optional) */
+/* Doubled class on purpose: placement must win over any family component
+   that sets its own position (polaroids, notes, cards are relative). */
+.lib-at.lib-at {
+  position: absolute;
+  left: calc(var(--u) * var(--x, 0));
+  top: calc(var(--u) * var(--y, 0));
+}
+.lib-at[style*="--w"] { width: calc(var(--u) * var(--w)); }
+.lib-at[style*="--h"] { height: calc(var(--u) * var(--h)); }
+/* Tilt anything a little: style="--tilt: -3" (degrees) */
+.lib-tilt { transform: rotate(calc(var(--tilt, 0) * 1deg)); }
+
+/* A screen-reader-only label, for drawings that carry no text of their own. */
+.lib-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* The independence sentence, wherever the logo appears. Never animated,
+   never hidden behind interaction. Each family restyles its color only. */
+.lib-notice {
+  font: 400 calc(var(--u) * 16) / 1.4 var(--lib-sans);
+  max-width: calc(var(--u) * 900);
+}
+
+.lib-stage img, .lib-band img { display: block; max-width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lib-stage *, .lib-band * { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,123 @@
+/*
+  Editorial family (ed-). Magazine pages: oversized type, hairline rules,
+  numbered features, captions doing real work. Calm enough for long reading,
+  sharp enough for a slide. Docs and markup for every piece: README.md here.
+*/
+
+/* ---------- Grounds ---------- */
+.ed-ground { background: var(--lib-paper); color: var(--lib-ink); }
+.ed-ground--ink { background: #1f211e; color: #f3efe5; }
+.ed-ground--ink .ed-kicker, .ed-ground--ink .ed-num { color: var(--lib-green-soft); }
+.ed-ground--ink .ed-head em, .ed-ground--ink .ed-spread em { color: var(--lib-green-soft); }
+.ed-ground--ink { --ed-quiet: #4a4d47; }
+.ed-ground--ink .ed-rule, .ed-ground--ink .ed-masthead { border-color: #f3efe5; }
+
+/* ---------- Furniture: masthead, footer line, folio ---------- */
+.ed-masthead {
+  position: absolute; left: calc(var(--u) * 80); right: calc(var(--u) * 80); top: calc(var(--u) * 48);
+  display: flex; justify-content: space-between; gap: calc(var(--u) * 24);
+  font: 500 calc(var(--u) * 17) / 1 var(--lib-mono); letter-spacing: .14em; text-transform: uppercase;
+  padding-bottom: calc(var(--u) * 16); border-bottom: calc(var(--u) * 2) solid currentColor;
+}
+.ed-masthead b { color: var(--lib-green); font-weight: 600; }
+.ed-footline {
+  position: absolute; left: calc(var(--u) * 80); right: calc(var(--u) * 80); bottom: calc(var(--u) * 40);
+  display: flex; justify-content: space-between; gap: calc(var(--u) * 40);
+  font: 400 calc(var(--u) * 15) / 1.4 var(--lib-mono); color: var(--lib-ink-quiet);
+  border-top: 1px solid var(--lib-rule); padding-top: calc(var(--u) * 12);
+}
+.ed-folio {
+  font: 700 calc(var(--u) * 520) / .8 var(--lib-sans); letter-spacing: -.06em;
+  color: transparent; -webkit-text-stroke: calc(var(--u) * 2) #d8d1c0; pointer-events: none;
+}
+.ed-folio--solid { color: var(--lib-green); -webkit-text-stroke: 0; }
+
+/* ---------- Type ---------- */
+.ed-kicker {
+  font: 600 calc(var(--u) * 18) / 1.2 var(--lib-mono); letter-spacing: .16em; text-transform: uppercase;
+  color: var(--lib-green);
+}
+.ed-head {
+  font: 700 calc(var(--u) * 128) / .92 var(--lib-sans); letter-spacing: -.045em;
+  margin: calc(var(--u) * 24) 0 calc(var(--u) * 32);
+}
+.ed-head--m { font-size: calc(var(--u) * 96); }
+.ed-head--s { font-size: calc(var(--u) * 72); letter-spacing: -.035em; }
+.ed-head em { font-style: italic; font-weight: 400; color: var(--lib-green); }
+.ed-dek { font: 400 calc(var(--u) * 30) / 1.35 var(--lib-sans); color: var(--lib-ink-soft); max-width: calc(var(--u) * 680); }
+.ed-ground--ink .ed-dek { color: #cfcabd; }
+.ed-byline { font: 400 calc(var(--u) * 16) / 1.4 var(--lib-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--lib-ink-quiet); }
+.ed-num { font: 700 calc(var(--u) * 20) / 1 var(--lib-mono); color: var(--lib-green); letter-spacing: .1em; }
+.ed-rule { border: 0; border-top: calc(var(--u) * 6) solid currentColor; margin: 0; }
+.ed-rule--hair { border-top-width: 1px; border-color: var(--lib-rule); }
+
+/* ---------- Figure with a caption that does work ---------- */
+.ed-figure img { width: 100%; height: auto; object-fit: cover; }
+.ed-figure figcaption {
+  font: 400 calc(var(--u) * 16) / 1.45 var(--lib-mono); color: #5d5f5a;
+  margin-top: calc(var(--u) * 14); max-width: calc(var(--u) * 560);
+}
+.ed-figure figcaption b { color: var(--lib-ink); font-weight: 600; }
+.ed-figure a { color: inherit; }
+
+/* ---------- Contents: numbered list in two columns ---------- */
+.ed-toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--u) * 64); list-style: none; padding: 0; margin: 0; grid-auto-flow: column; grid-template-rows: repeat(var(--rows, 4), auto); }
+.ed-toc li { display: grid; grid-template-columns: calc(var(--u) * 92) 1fr; padding: calc(var(--u) * 18) 0; border-top: 1px solid var(--lib-rule); }
+.ed-toc .ed-toc__n { font: 700 calc(var(--u) * 56) / .9 var(--lib-sans); color: var(--lib-green); letter-spacing: -.04em; }
+.ed-toc .ed-toc__t { font: 500 calc(var(--u) * 28) / 1.15 var(--lib-sans); letter-spacing: -.01em; }
+.ed-toc .ed-toc__d { display: block; margin-top: calc(var(--u) * 8); font: 400 calc(var(--u) * 15) / 1 var(--lib-mono); color: var(--lib-ink-quiet); letter-spacing: .1em; text-transform: uppercase; }
+
+/* ---------- Pull quote ---------- */
+.ed-pull { font: italic 400 calc(var(--u) * 52) / 1.08 var(--lib-sans); letter-spacing: -.02em; margin: 0; }
+.ed-pull::before { content: "\201C"; display: block; font: normal 700 calc(var(--u) * 160) / .6 var(--lib-sans); color: var(--lib-green); margin-bottom: calc(var(--u) * 20); }
+.ed-pull cite { display: block; font: normal 400 calc(var(--u) * 16) / 1.4 var(--lib-mono); color: var(--lib-ink-quiet); margin-top: calc(var(--u) * 24); letter-spacing: .08em; text-transform: uppercase; }
+
+/* ---------- Features: two to four numbered columns under heavy rules ---------- */
+.ed-features { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: calc(var(--u) * 48); }
+.ed-features > div { border-top: calc(var(--u) * 6) solid currentColor; padding-top: calc(var(--u) * 22); }
+.ed-features h3 { font: 700 calc(var(--u) * 34) / 1.05 var(--lib-sans); letter-spacing: -.02em; margin: calc(var(--u) * 14) 0; }
+.ed-features p { font: 400 calc(var(--u) * 21) / 1.45 var(--lib-sans); color: var(--lib-ink-soft); margin: 0; }
+.ed-ground--ink .ed-features p { color: #cfcabd; }
+
+/* ---------- Months: outline month names as a timeline ---------- */
+.ed-months { display: grid; grid-template-columns: repeat(var(--cols, 6), 1fr); }
+.ed-months > div { border-left: 1px solid var(--lib-rule); padding: 0 calc(var(--u) * 22); }
+.ed-months .ed-months__m { display: block; font: 700 calc(var(--u) * 96) / .9 var(--lib-sans); letter-spacing: -.05em; color: var(--ed-quiet, #d3ccbb); }
+/* (Filled in a quiet tone, not outlined: Google Sans is a variable font and its outlines show internal overlaps.) */
+.ed-months .is-now .ed-months__m { color: var(--lib-green); }
+.ed-months .is-end .ed-months__m { color: currentColor; font-style: italic; font-weight: 400; }
+.ed-months p { font: 400 calc(var(--u) * 20) / 1.4 var(--lib-sans); margin: calc(var(--u) * 26) 0 0; color: var(--lib-ink-soft); }
+.ed-months p b { display: block; color: var(--lib-ink); font-weight: 600; font-size: calc(var(--u) * 22); margin-bottom: calc(var(--u) * 6); }
+
+/* ---------- Article: drop cap, two columns, sidebar ---------- */
+.ed-article { display: grid; grid-template-columns: 2fr 1fr; column-gap: calc(var(--u) * 56); }
+.ed-article__body { columns: 2; column-gap: calc(var(--u) * 56); font: 400 calc(var(--u) * 20) / 1.55 var(--lib-sans); color: #2d2f2b; }
+.ed-article__body p { margin: 0; }
+.ed-article__body p + p { margin-top: calc(var(--u) * 14); }
+.ed-article__body > p:first-child::first-letter { float: left; font: 700 calc(var(--u) * 92) / .8 var(--lib-sans); color: var(--lib-green); margin: calc(var(--u) * 8) calc(var(--u) * 12) 0 0; }
+.ed-article__side { border-left: 1px solid var(--lib-rule); padding-left: calc(var(--u) * 40); }
+
+/* ---------- At a glance: big figures stacked with a small caption ---------- */
+.ed-glance { list-style: none; padding: 0; margin: 0; }
+.ed-glance li { margin-bottom: calc(var(--u) * 26); }
+.ed-glance b { display: block; font: 700 calc(var(--u) * 64) / 1 var(--lib-sans); letter-spacing: -.04em; }
+.ed-glance span { font: 400 calc(var(--u) * 19) / 1.4 var(--lib-sans); color: #5d5f5a; }
+
+/* ---------- Ledger table: hairline rows only ---------- */
+.ed-table { width: 100%; border-collapse: collapse; font: 400 calc(var(--u) * 21) / 1.4 var(--lib-sans); }
+.ed-table th { text-align: left; font: 600 calc(var(--u) * 15) / 1 var(--lib-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--lib-ink-quiet); padding: 0 0 calc(var(--u) * 12); border-bottom: calc(var(--u) * 2) solid currentColor; }
+.ed-table td { padding: calc(var(--u) * 14) calc(var(--u) * 16) calc(var(--u) * 14) 0; border-bottom: 1px solid var(--lib-rule); vertical-align: top; }
+.ed-table td:first-child { font-weight: 600; }
+
+/* ---------- Big quote spread: one sentence across the frame ---------- */
+.ed-spread { font: 700 calc(var(--u) * 110) / .98 var(--lib-sans); letter-spacing: -.045em; margin: 0; }
+.ed-spread em { font-style: italic; font-weight: 400; color: var(--lib-green); }
+
+/* ---------- Step list: steps as a numbered run of short paragraphs ---------- */
+.ed-steps { list-style: none; padding: 0; margin: 0; counter-reset: ed-step; }
+.ed-steps li { counter-increment: ed-step; display: grid; grid-template-columns: calc(var(--u) * 110) 1fr; padding: calc(var(--u) * 22) 0; border-top: 1px solid var(--lib-rule); }
+.ed-steps li::before { content: counter(ed-step, decimal-leading-zero); font: 700 calc(var(--u) * 44) / 1 var(--lib-sans); color: var(--lib-green); letter-spacing: -.03em; }
+.ed-steps b { display: block; font: 600 calc(var(--u) * 28) / 1.2 var(--lib-sans); }
+.ed-steps span { font: 400 calc(var(--u) * 20) / 1.45 var(--lib-sans); color: var(--lib-ink-soft); }
+
+.ed-ground .lib-notice { color: var(--lib-ink-quiet); }
