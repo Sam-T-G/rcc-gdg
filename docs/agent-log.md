@@ -15,6 +15,14 @@ Remove a line once it is answered and note the answer in that day's entry.
 - Spring 2027 hackathon: date, length, size, and who can come (the 12-03 room weighs in; plan `semesters/2026-fall/meetings/2026-12-03-plan.md`).
 
 <!-- newest entry below: add "## YYYY-MM-DD · Name (via Claude Code)" here and end it with a blank line -->
+## 2026-12-07 · Sam (via Claude Code)
+
+**Changed:** `4bc916a`: the Spring 2027 hackathon scaffold in `semesters/2026-fall/meetings/2026-12-03-plan.md` was updated at Sam's request from Google's Community Hub organizer pages (read 2026-12-07 from Sam's local export; the repo links the public developers.google.com pages and does not quote the export). The $5 event Cloud credits are paused, so the plan says not to promise them and names AI Studio's free deploy of a person's first two apps as the fallback. The affiliate letter moves to January so sponsor asks can carry it. Also added: the mini-hackathon checklist, the GDE travel rules (contact at least 5 weeks out, talks or workshops on highlighted topics only), the Bevy event type ("Free registration" plus the Hackathon tag), and co-hosting with a nearby GDG.
+
+**Issues:** Google's event support page links a global form (`goo.gle/global-communities-support-request`), but the November NA newsletter links `goo.gle/request-event-support`. The uncommitted `semesters/2027-spring/`, the `semesters/README.md` row, and two 10-01 media files on Sam's machine came from another session; they were left alone.
+
+**Next:** In January, ask Google's NA community team whether credits are back, which support form to use, and for the current Mini-Hackathon guide; request the affiliate letter.
+
 ## 2026-12-03 · Sam (via Claude Code)
 
 **Changed:**
